@@ -9,6 +9,7 @@ because the variable's value only exists once the program runs:
   Here players is variable created using let, so it can't be used to create a const.
 */
 
+
 fn main() {
     let _unused = 5;
     let name = "life";
