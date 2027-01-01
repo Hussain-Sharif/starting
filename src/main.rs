@@ -5,8 +5,7 @@ A const can't be built from a let variable,
 because the variable's value only exists once the program runs:
         const MAX_PLAYERS: u32 = players * 2;
   |                              ^^^^^^^ non-constant value
-
-  Here players is variable created using let, so it can't be used to create a const.
+    Here players is variable created using let, so it can't be used to create a const.
 */
 
 
